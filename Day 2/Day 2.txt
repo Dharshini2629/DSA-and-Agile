@@ -1,0 +1,111 @@
+You are developing a Course Category Management System for an online learning platform.
+ 
+The platform offers different categories of technical courses, such as:
+ 
+- Programming
+- Database
+- Cloud Computing
+- Artificial Intelligence
+- Testing
+- DevOps
+- Cyber Security
+ 
+Your task is to organize these course categories using a Binary Search Tree.
+ 
+The BST should allow the platform to insert new categories, display categories using different traversal techniques, and search for a particular category.
+ 
+### Requirements
+ 
+Implement the following operations:
+ 
+1. Create a BST using the given course categories.
+2. Display all categories using Inorder Traversal.
+3. Display all categories using Preorder Traversal.
+4. Display all categories using Postorder Traversal.
+5. Search for a particular course category.
+6. Insert a new course category into the BST.
+7. Display the updated BST using Inorder Traversal.
+ 
+ 
+### Task 2: Search for a Course Category
+ 
+Problem Statement:
+ 
+Allow the user to enter a course category name and search for it in the BST.
+ 
+Sample Input:
+ 
+```text
+Enter category to search: DevOps
+```
+ 
+Sample Output:
+ 
+```text
+Category Found: DevOps
+```
+ 
+Another Sample Input:
+ 
+```text
+Enter category to search: Machine Learning
+```
+ 
+Sample Output:
+ 
+```text
+Category Not Found
+```
+ 
+### Task 3: Insert a New Course Category
+ 
+Problem Statement:
+ 
+Allow the user to insert a new course category into the existing BST.
+ 
+Sample Input:
+ 
+```text
+Enter new category: Mobile Development
+```
+ 
+Sample Output:
+ 
+```text
+Category inserted successfully.
+```
+ 
+Display the updated categories using Inorder Traversal.
+ 
+Assume that a hash table has 10 buckets and uses this hash function:
+ 
+```text
+Index = Student ID % 10
+```
+ 
+Calculate the bucket index for these Student IDs:
+ 
+```text
+101
+112
+123
+134
+145
+155
+165
+```
+ 
+Complete this table:
+ 
+| Student ID | Calculation | Bucket Index |
+|---:|---|---|
+| 101 | 101 % 10 | ? |
+| 112 | 112 % 10 | ? |
+| 123 | 123 % 10 | ? |
+| 134 | 134 % 10 | ? |
+| 145 | 145 % 10 | ? |
+| 155 | 155 % 10 | ? |
+| 165 | 165 % 10 | ? |
+ 
+**Task:** Identify which Student IDs cause collisions and explain how Separate Chaining can handle them.
+ 
