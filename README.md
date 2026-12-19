@@ -11,11 +11,7 @@ A collection of daily assignments completed as part of the C# Digital Foundation
 | [Day 3](./Day%203/) | Agile product planning: a Hospital Appointment Booking Application vision, stakeholders, epics, user stories, INVEST review, acceptance criteria, prioritisation, Planning Poker, and Jira/DoR/DoD notes. Also includes a separate TMS backlog exercise. |
 | [Day 4](./Day%204/) | Sprint planning and goal setting, change impact analysis, stand-up blocker resolution, velocity calculation, sprint retrospective, and automation's role in the Definition of Done. |
 
-## How to Use
-
-Open the Markdown (`.md`) and text (`.txt`) files in the relevant day folder to review each assignment. The documents are organized by day and task; no build or setup steps are required.
-
-## Topics at a Glance
+## Topics 
 
 - **Data structures and algorithms:** searching, sorting, binary search trees, hash tables, and collision handling.
 - **Agile and Scrum:** product vision, backlog refinement, estimation, sprint planning, team events, retrospectives, and delivery quality.
